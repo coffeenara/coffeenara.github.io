@@ -231,9 +231,18 @@ def build(S, E, X):
 <section>
 <h2>진행 순서</h2>
 {steps(E)}
+</section>
+
+<section>
+<h2>실제로 찾아간 매장들</h2>
+<p>아래는 커피나라가 방문 테스트를 진행한 매장들입니다. 매장마다 머신과 그라인더가 달라서, 같은 원두라도 세팅은 매장마다 다르게 잡습니다.</p>
 <div class="gallery two">
-{fig(E, "store-test-espresso.jpg", "방문 테스트 중 매장 머신의 포터필터에서 샷 잔으로 떨어지는 에스프레소", "실제 매장 방문 테스트. 그 매장의 머신과 그라인더로 추출합니다.")}
+{fig(E, "espresso-extraction.jpg", "방문한 매장의 에스프레소 머신에서 샷 잔 두 개로 추출되는 에스프레소", "방문 테스트 매장 1")}
+{fig(E, "store-test-espresso.jpg", "방문한 매장의 머신 포터필터에서 샷 잔으로 떨어지는 에스프레소", "방문 테스트 매장 2")}
+{fig(E, "store-test-3.jpg", "방문한 매장의 2그룹 에스프레소 머신에서 스테인리스 피처로 추출되는 에스프레소", "방문 테스트 매장 3")}
+{fig(E, "store-test-4.jpg", "방문한 매장의 머신에서 두 줄기로 피처에 떨어지는 에스프레소를 가까이서 찍은 모습", "방문 테스트 매장 4")}
 </div>
+<p class="note">{S.AS_OF} 기준 안내입니다. 원두 샘플은 택배로 보내 드리지 않고, 매장 방문 테스트로만 진행합니다.</p>
 </section>
 
 <section class="split">
@@ -266,7 +275,7 @@ def build(S, E, X):
                     f"제안합니다. 100% 무료, 월 {S.MIN_KG}kg 이상 사용 매장, 서울·부산·대구·광주·대전 등 제주도와 배로만 갈 수 "
                     "있는 섬을 뺀 전국, 오픈 준비 매장도 신청 가능.",
         body=free,
-        faq=["free_sample", "visit", "free_cost", "education", "store_diff", "region", "region_small", "bridge", "new_store", "min",
+        faq=["free_sample", "sample_order", "visit", "free_cost", "education", "store_diff", "region", "region_small", "bridge", "new_store", "min",
              "unsatisfied", "contact"],
         schema=[X.service_schema(), X.education_schema()],
         image="espresso-extraction.jpg",
